@@ -1,0 +1,1 @@
+Windows executable files can be provided upon request: edgar@anatel.gov.br
