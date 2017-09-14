@@ -10,7 +10,7 @@ On windows, open Anaconda Prompt and type:
 
 > conda install shapely
 
-On Linux and Mac, type the commands above directly on command line
+On Linux and macOS, type the commands above directly on command line
 
 ### 4. Ready!
 After these steps, the simulation environment is ready to use. Type `python` on command line to check if environment variables are configured.
